@@ -1,0 +1,6 @@
+outputs/
+docs/
+
+.env
+
+__pycache__/
