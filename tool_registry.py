@@ -117,10 +117,8 @@ class ToolRegistry:
             # role, name = args.split(" ", 1)
             locator = f"""aria-ref={args}"""
             await self.browser.click_by_locator(locator, timeout=10000)
-            # return {"status": "success", "content": f"Clicked element: {args}", "error": None}
             return util.content_to_last_result(f"Clicked element: {args}")
         except Exception as e:
-            # return {"status": "failed", "content": None, "error": str(e)}
             return util.exception_to_last_result(e)
 
     async def _handle_back(self, args: str, step: int):
@@ -129,7 +127,6 @@ class ToolRegistry:
             # return {"status": "success", "content": "Navigated back", "error": None}
             return util.content_to_last_result("Navigated back")
         except Exception as e:
-            # return {"status": "failed", "content": None, "error": str(e)}
             return util.exception_to_last_result(e)
 
     async def _handle_done(self, args: str, step: int):
