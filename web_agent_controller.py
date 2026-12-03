@@ -91,9 +91,9 @@ class WebAgentController:
         return state
 
     # --- Main loop ---
-    async def run(self, start_url: str):
+    async def run(self):
         await self.browser.start()
-        await self.browser.navigate(start_url)
+        # await self.browser.navigate(start_url)
 
         # Initial state: success with no previous result
         last_result = {"status": "success", "content": None, 'omit_page': False}

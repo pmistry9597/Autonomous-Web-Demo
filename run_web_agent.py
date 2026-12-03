@@ -11,9 +11,9 @@ async def main():
     if not api_key:
         raise ValueError("OPENROUTER_API_KEY not found in .env file")
     
-    prompt_section = "isaac-arthur-book-search"
-    assistant_overview = disk_read.extract_file(f"prompt-infos/{prompt_section}/assistant-overview.md")
-    goal = disk_read.extract_file(f"prompt-infos/{prompt_section}/goal.md")
+    goal_name = "isaac-arthur-book-search"
+    assistant_overview = disk_read.extract_file(f"prompt-infos/assistant-overview.md")
+    goal = disk_read.extract_file(f"prompt-infos/goals/{goal_name}.md")
 
     agent = WebAgentController(
         api_key=api_key,
@@ -21,7 +21,7 @@ async def main():
         goal=goal,
         max_steps=50,
     )
-    result = await agent.run("https://isaacarthur.net/")
+    result = await agent.run()
     print(f"Result: {result}")
     print(f"Extracted: {agent.extracted_data}")
 
