@@ -31,6 +31,7 @@ class BrowserController:
 
     async def click_by_locator(self, locator: str, timeout=30000):
         await self.page.locator(locator).click(timeout=timeout)
+        await self.page.wait_for_load_state("networkidle")
     
     async def fill_text(self, locator: str, text: str):
         """Fill text into an element identified by locator."""
