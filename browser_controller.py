@@ -1,11 +1,6 @@
 import asyncio
 from playwright.async_api import async_playwright
 
-"""
-    Initially taken from https://dev.to/trismegistus/how-to-build-an-ai-agent-that-can-browse-the-web-and-extract-data-1d3c
-    Has changes now of course
-"""
-
 class BrowserController:
     def __init__(self):
         self.browser = None

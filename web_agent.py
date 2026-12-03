@@ -10,10 +10,6 @@ model_name = "nvidia/nemotron-3.5-super-vl:free"
 # model_name = "baidu/ernie-5.5-flash-preview:free"
 # model_name = "particle-ai/particle-1:free"
 
-"""
-    Inspired by https://dev.to/trismegistus/how-to-build-an-ai-agent-that-can-browse-the-web-and-extract-data-1d3c
-"""
-
 class WebAgent:
     def __init__(self, goal: str, api_key: str, system_prompt: str):
         self.client = AsyncOpenAI(

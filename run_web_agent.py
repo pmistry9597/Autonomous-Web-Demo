@@ -4,6 +4,10 @@ import asyncio
 import os
 from dotenv import load_dotenv
 
+"""
+    Inspired by https://dev.to/trismegistus/how-to-build-an-ai-agent-that-can-browse-the-web-and-extract-data-1d3c
+"""
+
 load_dotenv()  # Load .env file
 
 async def main():
@@ -12,6 +16,7 @@ async def main():
         raise ValueError("OPENROUTER_API_KEY not found in .env file")
     
     goal_name = "isaac-arthur-book-search"
+    # goal_name = "library-search"
     assistant_overview = disk_read.extract_file(f"prompt-infos/assistant-overview.md")
     goal = disk_read.extract_file(f"prompt-infos/goals/{goal_name}.md")
 
@@ -22,7 +27,7 @@ async def main():
         max_steps=50,
     )
     result = await agent.run()
-    print(f"Result: {result}")
-    print(f"Extracted: {agent.extracted_data}")
+    print(f"🏆 Result: \n{result}")
+    print(f"📌 Extracted: {agent.extracted_data}")
 
 asyncio.run(main())
