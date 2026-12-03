@@ -1,5 +1,6 @@
 outputs/
 docs/
+prompt-infos/goals/
 
 .env
 

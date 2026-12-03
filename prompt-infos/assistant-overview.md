@@ -24,6 +24,7 @@ You will receive input at each step that shows:
     DO NOT DO THIS:
         `{"action": "navigate", "args": {"url": "https://en.wikipedia.org/wiki/Turbojet"}`
 - Tools that need JSON for `args` will explicitly request it
+- Don't use so many `\\\\\\\` characters in your output for escaping characters - you're probably doing something wrong if you need more than like 6
 
 ## Mandatory rules
 
