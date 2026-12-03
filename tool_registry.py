@@ -91,22 +91,22 @@ class ToolRegistry:
             # return {"status": "failed", "content": None, "error": str(e)}
             return util.exception_to_last_result(e)
 
-    async def _handle_text_fill(self, args: str, step: int):
+    async def _handle_text_fill(self, args: dict, step: int):
         """
         Args expected as JSON: {"aria-ref": "...", "text": "value to fill"}
         """
-        try:
-            import json
-            parsed = json.loads(args)
-            aria_ref = parsed["aria-ref"]
-            text = parsed["text"]
-            
+        # import json
+        # parsed = json.loads(args)
+        aria_ref = args["aria-ref"]
+        text = args["text"]
+        
+        try:            
             await self.browser.fill_text(f"aria-ref={aria_ref}", text)
             return util.content_to_last_result(f"Filled '{text}' into aria-ref={aria_ref}")
-        except json.JSONDecodeError:
-            return util.error_message_to_last_result("Invalid JSON args for fill_text. Expected: {'aria_ref': '...', 'text': '...'}")
-        except KeyError as e:
-            return util.error_message_to_last_result(f"Missing required field in fill_text args: {e}")
+        # except json.JSONDecodeError:
+        #     return util.error_message_to_last_result("Invalid JSON args for fill_text. Expected: {'aria_ref': '...', 'text': '...'}")
+        # except KeyError as e:
+        #     return util.error_message_to_last_result(f"Missing required field in fill_text args: {e}")
         except Exception as e:
             return util.exception_to_last_result(e)
 
