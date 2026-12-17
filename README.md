@@ -57,7 +57,10 @@ Give it a natural-language goal — it drives a real browser, reads pages via AR
 
 - **ARIA over raw DOM** — semantic, accessible, ~10x fewer tokens - and perfect for LLM consumption
 - **Tool registry pattern** — add tools without tight coupling with loop
-- **Error-as-state** — failed actions become context for next decision - allows LLM to correct itself
+<!-- - **Error-as-state** — failed actions become context for next decision - allows LLM to correct itself -->
+- **Result as state**
+    - Includes current browser state + action result for complete view of app state
+    - Failed actions become context for next decision - allows LLM to correct itself
 - **Prompt construction via Markdown** — Markdown is more intuitive for natural language, and can easily separate into different tasks
 
 ## Commit History Note
