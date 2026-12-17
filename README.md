@@ -1,4 +1,4 @@
-# autonomous-web
+# Autonomous-Web-Demo
 
 A web-browsing AI agent that pursues goals by perceiving, reasoning, and acting in a loop. A good way to show that I understand how agentic apps work without any fancy libraries like LangChain or LangGraph abstracting it away for me.
 
@@ -62,7 +62,7 @@ Give it a natural-language goal — it drives a real browser, reads pages via AR
 
 ## Commit History Note
 
-This began as a private learning project. The git history reflects iterative exploration (prompts, models, error handling) rather than clean feature commits. I'm sharing it now as a demonstration of the core agentic architecture — not as a polished library.
+This began as a private learning project - it doesn't actually show my full development process! It was only once I completed the prompt loading did I realize I added enough features for it to be considered a standalone project.
 
 ## Quick Start
 
