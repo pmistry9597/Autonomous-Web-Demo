@@ -9,10 +9,14 @@ https://isaacarthur.net/
 
 ## Final result you give
 
-Should be your top 5 books recommended.
+Should be your top 8 books recommended.
 When you're done, output in the following format - should at least roughly follow this but we're not strict here:
 
-<format>
+<format type="markdown">
+
+<note>
+Feel free to have any titles or fancy markdown you want
+</note>
 
 <block>
 Overview of why you think these are good recommendations - does not need to be too long
@@ -44,4 +48,4 @@ Overview of why you think these are good recommendations - does not need to be t
 
 ## Methods
 
-I want you to consider at least 30 books before making a call. Try looking throughout the given website, look through several pages, even picking off books at random.
+I want you to consider at least 60 books before making a call. Try looking throughout the given website, look through several pages, even picking off books at random.

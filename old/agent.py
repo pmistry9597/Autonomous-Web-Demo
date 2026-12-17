@@ -15,7 +15,7 @@ class Agent:
                 # Required for app attribution to show up on OpenRouter
                 "HTTP-Referer": "localhost", 
                 # The actual display name that will appear in OpenRouter
-                "X-OpenRouter-Title": "Its MEEEEEE" 
+                "X-OpenRouter-Title": "Autonomous Web Agent"
             },
         )
         # self.goal = goal

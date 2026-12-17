@@ -2,8 +2,8 @@ from openai import AsyncOpenAI
 import json
 import asyncio
 
-# model_name = "nvidia/nemotron-3-ultra-550b-a55b:free"
-model_name = "nvidia/nemotron-3.5-super-vl:free"
+model_name = "nvidia/nemotron-3-ultra-550b-a55b:free"
+# model_name = "nvidia/nemotron-3.5-super-vl:free"
 # model_name = "recursive/flint-v1.0:free"
 
 ### Models that did not work as well
@@ -20,7 +20,7 @@ class WebAgent:
                 # Required for app attribution to show up on OpenRouter
                 "HTTP-Referer": "localhost", 
                 # The actual display name that will appear in OpenRouter
-                "X-OpenRouter-Title": "Its MEEEEEE" 
+                "X-OpenRouter-Title": "Autonomous Web Agent" 
             }
         )
         self.goal = goal
