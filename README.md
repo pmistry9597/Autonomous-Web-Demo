@@ -1,6 +1,6 @@
 # autonomous-web
 
-A web-browsing AI agent that pursues goals by perceiving, reasoning, and acting in a loop.
+A web-browsing AI agent that pursues goals by perceiving, reasoning, and acting in a loop. A good way to show that I understand how agentic apps work without any fancy libraries like LangChain or LangGraph abstracting it away for me.
 
 ## What It Does
 
@@ -55,11 +55,10 @@ Give it a natural-language goal — it drives a real browser, reads pages via AR
 
 **Key design choices:**
 
-- **ARIA over raw DOM** — semantic, accessible, ~10x fewer tokens
-- **Tool registry pattern** — add tools without touching the loop
-- **Streaming reasoning** — surfaces model "thinking" via OpenRouter reasoning tokens
-- **Error-as-state** — failed actions become context for next decision (self-correction)
-- **Prompt-driven goals** — behavior defined in Markdown, not code
+- **ARIA over raw DOM** — semantic, accessible, ~10x fewer tokens - and perfect for LLM consumption
+- **Tool registry pattern** — add tools without tight coupling with loop
+- **Error-as-state** — failed actions become context for next decision - allows LLM to correct itself
+- **Prompt construction via Markdown** — Markdown is more intuitive for natural language, and can easily separate into different tasks
 
 ## Commit History Note
 
